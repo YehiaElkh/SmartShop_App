@@ -1,0 +1,162 @@
+[
+  {
+    "id": "1",
+    "name": "Smartphone Android Pro",
+    "price": "2999 DH",
+    "description": "Smartphone haut de gamme avec écran AMOLED 6.7\", processeur Snapdragon 8 Gen 2, 128 Go de stockage, 8 Go de RAM, caméra principale 108MP avec stabilisation optique, charge rapide 65W",
+    "imagePath": "assets/products/phone.png",
+    "category": "Phones",
+    "rating": 4.8,
+    "reviews": 342,
+    "isNew": true,
+    "isFeatured": true,
+    "features": [
+      "Processeur Snapdragon 8 Gen 2",
+      "Écran AMOLED 6.7\" 120Hz",
+      "Caméra 108MP avec stabilisation",
+      "Charge rapide 65W",
+      "5G et WiFi 6E",
+      "Android 14 avec 3 ans de mises à jour"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Laptop Gaming Pro X15",
+    "price": "12999 DH",
+    "description": "Ordinateur portable gaming avec processeur Intel Core i7-13700H, carte graphique NVIDIA RTX 4060 8GB, 16GB RAM DDR5, SSD NVMe 512GB, écran 15.6\" FHD 165Hz",
+    "imagePath": "assets/products/laptop.png",
+    "category": "Laptops",
+    "rating": 4.7,
+    "reviews": 218,
+    "isNew": false,
+    "isFeatured": true,
+    "features": [
+      "Intel Core i7-13700H (14 cœurs)",
+      "NVIDIA RTX 4060 8GB",
+      "16GB RAM DDR5 5200MHz",
+      "SSD NVMe 512GB (extensible)",
+      "Écran 165Hz avec G-Sync",
+      "Clavier RGB personnalisable"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "SmartWatch Elite Series 8",
+    "price": "1299 DH",
+    "description": "Montre connectée avec écran OLED always-on, GPS intégré, surveillance du rythme cardiaque, oxymètre, étanche 50m, autonomie 7 jours",
+    "imagePath": "assets/products/watch.png",
+    "category": "Watch",
+    "rating": 4.6,
+    "reviews": 567,
+    "isNew": true,
+    "isFeatured": false,
+    "features": [
+      "Écran OLED 1.9\" always-on",
+      "GPS + GLONASS + Galileo",
+      "Capteur ECG et oxymètre",
+      "Étanchéité 50m",
+      "Autonomie jusqu'à 7 jours",
+      "100+ modes sportifs"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Console Gaming NextGen X",
+    "price": "4599 DH",
+    "description": "Console de jeu nouvelle génération avec SSD ultra-rapide 1TB, ray tracing matériel, résolution 4K à 120fps, lecteur Blu-ray 4K UHD",
+    "imagePath": "assets/products/gaming.png",
+    "category": "Gaming",
+    "rating": 4.9,
+    "reviews": 892,
+    "isNew": false,
+    "isFeatured": true,
+    "features": [
+      "GPU AMD RDNA 3 avec Ray Tracing",
+      "SSD NVMe 1TB (vitesse 7GB/s)",
+      "4K natif jusqu'à 120fps",
+      "8K ready avec upscaling",
+      "Audio 3D Tempest",
+      "Rétrocompatibilité complète"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Écouteurs Pro ANC Wireless",
+    "price": "899 DH",
+    "description": "Écouteurs sans fil avec réduction de bruit active, son Hi-Res, autonomie 30h avec boîtier, charge USB-C rapide, résistance IPX4",
+    "imagePath": "assets/products/earbuds.png",
+    "category": "Accessoires",
+    "rating": 4.5,
+    "reviews": 423,
+    "isNew": false,
+    "isFeatured": false,
+    "features": [
+      "ANC (réduction de bruit active)",
+      "Audio Hi-Res certifié",
+      "Autonomie 30h totale",
+      "Bluetooth 5.3 multipoint",
+      "Résistance IPX4",
+      "Charge rapide: 15min = 3h"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Tablette Pro 12.9\"",
+    "price": "5499 DH",
+    "description": "Tablette professionnelle avec écran Liquid Retina XDR 12.9\", puce M2, 256GB, support 5G, Face ID, compatible Apple Pencil et Magic Keyboard",
+    "imagePath": "assets/products/tablet.png",
+    "category": "Phones",
+    "rating": 4.8,
+    "reviews": 156,
+    "isNew": true,
+    "isFeatured": false,
+    "features": [
+      "Puce Apple M2 (8 cœurs)",
+      "Écran Liquid Retina XDR 12.9\"",
+      "256GB de stockage",
+      "5G ultra-rapide",
+      "Caméras TrueDepth",
+      "Compatibilité stylet et clavier"
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Souris Gaming RGB Pro",
+    "price": "399 DH",
+    "description": "Souris gaming avec capteur optique 25600 DPI, 8 boutons programmables, éclairage RGB 16.8M couleurs, câble tressé détachable",
+    "imagePath": "assets/products/mouse.png",
+    "category": "Accessoires",
+    "rating": 4.4,
+    "reviews": 289,
+    "isNew": false,
+    "isFeatured": false,
+    "features": [
+      "Capteur PMW3389 25600 DPI",
+      "8 boutons programmables",
+      "RGB 16.8M couleurs",
+      "Poids ajustable",
+      "Switches Omron 50M clics",
+      "Polling rate 1000Hz"
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Clavier Mécanique RGB",
+    "price": "699 DH",
+    "description": "Clavier mécanique full-size avec switches Cherry MX, éclairage RGB per-key, repose-poignet magnétique, aluminium brossé",
+    "imagePath": "assets/products/keyboard.png",
+    "category": "Accessoires",
+    "rating": 4.7,
+    "reviews": 378,
+    "isNew": false,
+    "isFeatured": false,
+    "features": [
+      "Switches Cherry MX (au choix)",
+      "RGB per-key programmable",
+      "Châssis aluminium",
+      "Repose-poignet magnétique",
+      "USB passthrough",
+      "Molette multimédia"
+    ]
+  }
+]
